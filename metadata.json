@@ -1,0 +1,6 @@
+{
+  "name": "BK SMART — SMPN 1 Tanjungsari",
+  "description": "Sistem Digital Bimbingan & Konseling SMPN 1 Tanjungsari Sumedang — Digital Case Management & Student Development System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "smpn1tjssmd/bk-smart-api",
+  "description": "BK SMART — Sistem Digital Bimbingan & Konseling SMPN 1 Tanjungsari Sumedang (PHP 8.x REST API)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
